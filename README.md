@@ -25,10 +25,10 @@ C++ · Software Development · Geode · Geometry Dash · Systems & Tooling
 
 ### Achievement's
 
--Bypassing an iPhone 11's Activation Lock, then getting sent back to Activation Lock and tools not working anymore, then using Usbliter8 to erase the phone and bypass again
--Removing Google Admin on a school issued Cromebook and installing Linux Mint through UEFI
--Jailbreaking an iPhone 6s Plus
--Handing out a leaked Geometry Dash cheat and leading to thousands of people using different copies of said mod
+- Bypassing an iPhone 11's Activation Lock, then getting sent back to Activation Lock and tools not working anymore, then using Usbliter8 to erase the phone and bypass again
+- Removing Google Admin on a school issued Cromebook and installing Linux Mint through UEFI
+- Jailbreaking an iPhone 6s Plus
+- Handing out a leaked Geometry Dash cheat and leading to thousands of people using different copies of said mod
 
 
 ---
