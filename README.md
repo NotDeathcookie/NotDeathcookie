@@ -18,10 +18,10 @@ C++ · Software Development · Geode · Geometry Dash · Systems & Tooling
 
 ### About me
 
--I love github and github actions
--I like jailbreaking
--I like bypassing/exploits
--I love checkm8 but the only device that supports it has a broken home button
+- I love github and github actions
+- I like jailbreaking
+- I like bypassing/exploits
+- I love checkm8 but the only device that supports it has a broken home button
 
 ### Achievement's
 
