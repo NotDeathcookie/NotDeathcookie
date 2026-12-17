@@ -32,3 +32,4 @@ C++ · Software Development · Geode · Geometry Dash · Systems & Tooling
 
 
 ---
+[Discord](https://discord.gg/6bFwGHGpHD)
